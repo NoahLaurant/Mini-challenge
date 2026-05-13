@@ -5,3 +5,29 @@
 .reponse{
     color: red;
 }
+
+.casepixel{
+    border: 1px solid rgb(168, 165, 165);
+    width: 30px;
+    height: 30px;
+}
+
+.remplir{
+    background-color: red;
+}
+
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.space-between{
+    justify-content: space-between;
+}
+
+
+
+.card{
+    background-color: aqua;
+    border-radius: 20px;
+}

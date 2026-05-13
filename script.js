@@ -51,15 +51,17 @@ function afficheReponse(trucAafficher){
     document.querySelector(".reponse").innerHTML = trucAafficher
 }
 
-function afficheReponse(trucAafficher){
+function afficheQuestion(trucAafficher){
     document.querySelector(".question").innerHTML = trucAafficher
 }
 
 
-//role :
-//parametre :
-//return :
+//role :faire un scenario
+//parametre : tableau
+//return : rien
 function scenarioChatJSP(tableau) {
     let reponse = poserQuestion();
-    let reponseChoisi = piocheReponseAleatoire;
+    let reponseChoisi = piocheReponseAleatoire(tableau);
+    afficheQuestion(reponse);
+    afficheReponse(reponseChoisi);
 }

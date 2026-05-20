@@ -13,9 +13,9 @@
     });
     
     function effacer(){
-    let boites = document.querySelectorAll(".casepixel")
+    let boites = document.querySelectorAll("button")
     boites.forEach(boite=>{
-        boite.classList.remove("remplir")
+        boite.classList.toggle("bouton:hover")
     })
 }
     let boutonChoisir = document.querySelector("#btnEffacer")
